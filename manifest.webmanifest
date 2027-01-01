@@ -1,0 +1,16 @@
+{
+  "name": "nflstreams.online — Live Sports Schedule",
+  "short_name": "LiveSoccer",
+  "description": "Clean light-mode live sports schedule directory covering Soccer, NFL, NBA, NHL, MLB, MMA, and Boxing.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#eef4ff",
+  "theme_color": "#059669",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

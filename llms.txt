@@ -1,0 +1,21 @@
+# nflstreams.online
+
+> nflstreams.online is a light-mode live sports schedule and directory hub covering Soccer, NBA, NFL RedZone, CFB, NHL, MLB, MMA, and Boxing.
+
+## Primary Pages
+- [Home / Live Schedule](https://nflstreams.online/): Real-time sports fixture schedule with local timezone conversion.
+- [About Us](https://nflstreams.online/about-us.html): Editorial team and platform overview.
+- [DMCA Policy](https://nflstreams.online/dmca.html): Copyright compliance and takedown process.
+- [Privacy Policy](https://nflstreams.online/privacy-policy.html): Data handling and cookie policy.
+- [Terms and Conditions](https://nflstreams.online/terms-and-conditions.html): Platform usage terms.
+- [Disclaimer](https://nflstreams.online/disclaimer.html): Third-party embed and content disclaimer.
+- [Contact Us](https://nflstreams.online/contact.html): Support and inquiries (dmca@nflstreams.online).
+
+## Sports Covered
+- Global Soccer & English Premier League (EPL)
+- NFL & NFL RedZone
+- College Football (NCAAF / CFB)
+- NBA Basketball
+- NHL Hockey
+- MLB Baseball
+- UFC, MMA & Championship Boxing
